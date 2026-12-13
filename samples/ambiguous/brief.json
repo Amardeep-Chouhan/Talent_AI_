@@ -1,0 +1,643 @@
+{
+  "summary": "Of the ads we screened for Software Engineer in Texas, 34 matched. The median annual midpoint was USD 188,000.00.",
+  "coverage": {
+    "adzuna_total_initial_query": 1863,
+    "retrieved": 50,
+    "unique_relevant": 34,
+    "comparable_salaries": 7
+  },
+  "insights": [
+    {
+      "finding": "Unique matching ads",
+      "confidence": "High",
+      "count": 34,
+      "posting_ids": [
+        "5996272974",
+        "5996272986",
+        "5996272924",
+        "5996272946",
+        "5975947797",
+        "5989969751",
+        "5998828794",
+        "5989970167",
+        "5996233668",
+        "5996233695",
+        "5996234394",
+        "5994771972",
+        "5994772344",
+        "5994772531",
+        "5994422570",
+        "5996234281",
+        "5998542776",
+        "5965013914",
+        "5996789173",
+        "5998727785",
+        "5989969575",
+        "5991432659",
+        "5954920193",
+        "5952541740",
+        "5972180668",
+        "5960758520",
+        "5992672821",
+        "5989976910",
+        "6000488072",
+        "5988225894",
+        "5994772122",
+        "5994772126",
+        "5994772110",
+        "6002259707"
+      ]
+    },
+    {
+      "finding": "Posted in the last 30 days",
+      "confidence": "High",
+      "count": 30,
+      "posting_ids": [
+        "5996272974",
+        "5996272986",
+        "5996272924",
+        "5996272946",
+        "5975947797",
+        "5989969751",
+        "5998828794",
+        "5989970167",
+        "5996233668",
+        "5996233695",
+        "5996234394",
+        "5994771972",
+        "5994772344",
+        "5994772531",
+        "5994422570",
+        "5996234281",
+        "5998542776",
+        "5996789173",
+        "5998727785",
+        "5989969575",
+        "5991432659",
+        "5972180668",
+        "5992672821",
+        "5989976910",
+        "6000488072",
+        "5988225894",
+        "5994772122",
+        "5994772126",
+        "5994772110",
+        "6002259707"
+      ]
+    },
+    {
+      "finding": "Disclosed pay",
+      "confidence": "Low",
+      "count": 7,
+      "posting_ids": [
+        "5996272974",
+        "5996272986",
+        "5996272924",
+        "5996272946",
+        "5975947797",
+        "5994422570",
+        "6002259707"
+      ]
+    },
+    {
+      "finding": "Median annual midpoint — USD 188,000.00",
+      "confidence": "Low",
+      "count": 7,
+      "posting_ids": [
+        "5996272974",
+        "5996272986",
+        "5996272924",
+        "5996272946",
+        "5975947797",
+        "5994422570",
+        "6002259707"
+      ]
+    },
+    {
+      "finding": "Hiring employer — Housecall Pro",
+      "confidence": "Medium",
+      "count": 6,
+      "posting_ids": [
+        "5994771972",
+        "5994772344",
+        "5994772531",
+        "5994772122",
+        "5994772126",
+        "5994772110"
+      ]
+    },
+    {
+      "finding": "Hiring employer — Judge Group, Inc.",
+      "confidence": "Medium",
+      "count": 5,
+      "posting_ids": [
+        "5998828794",
+        "5989970167",
+        "5989969575",
+        "5952541740",
+        "6000488072"
+      ]
+    },
+    {
+      "finding": "Hiring employer — IBM",
+      "confidence": "Low",
+      "count": 4,
+      "posting_ids": [
+        "5996272974",
+        "5996272986",
+        "5996272924",
+        "5996272946"
+      ]
+    },
+    {
+      "finding": "Skill — C++",
+      "confidence": "Low",
+      "count": 4,
+      "posting_ids": [
+        "5994422570",
+        "5998542776",
+        "5996789173",
+        "5989976910"
+      ]
+    },
+    {
+      "finding": "Skill — Linux",
+      "confidence": "Low",
+      "count": 3,
+      "posting_ids": [
+        "5989969751",
+        "5994422570",
+        "5998542776"
+      ]
+    },
+    {
+      "finding": "Skill — Java",
+      "confidence": "Low",
+      "count": 2,
+      "posting_ids": [
+        "5996234281",
+        "6000488072"
+      ]
+    },
+    {
+      "finding": "Skill — backend services",
+      "confidence": "Low",
+      "count": 2,
+      "posting_ids": [
+        "5996789173",
+        "5989976910"
+      ]
+    },
+    {
+      "finding": "Skill — APIs",
+      "confidence": "Low",
+      "count": 2,
+      "posting_ids": [
+        "5996789173",
+        "5989976910"
+      ]
+    }
+  ],
+  "pay": {
+    "currency": "USD",
+    "disclosed": 7,
+    "disclosure_percent": 20.6,
+    "comparable": 7,
+    "median": 188000.0,
+    "p25": 167750.0,
+    "p75": 215000.0
+  },
+  "recommendations": {
+    "title": "Software Engineer",
+    "annual_band": [
+      167750.0,
+      215000.0
+    ],
+    "skills": [
+      "C++",
+      "Linux",
+      "Java",
+      "backend services",
+      "APIs"
+    ]
+  },
+  "outlook": "Hard to fill",
+  "reason": "30 ads from 12 known employers in the last 30 days.",
+  "run_notes": [
+    "Adzuna as of 2026-12-13 UTC. Request — Engineer, Texas",
+    "Which role or discipline should I research? — Software Engineer",
+    "Should I search all of Texas, or a specific city? — Texas",
+    "Required — None",
+    "Preferred — None",
+    "Ads analysed — 50. Excluded 15 unrelated and 1 uncertain. Unprocessed 0.",
+    "Demand only. Candidate supply is unknown. Missing currency defaults to the local currency.",
+    "Annual pay assumes 2,080 hours or 12 months. Untagged pay assumes a year, excluding midpoints below INR 100,000 or USD 10,000.",
+    "Software Engineer · days — 60 · rows — 50.",
+    "Search coverage may be partial. Totals across queries can overlap."
+  ],
+  "evidence": [
+    {
+      "id": "5996272974",
+      "title": "Confluent - Staff Software Engineer - Infrastructure",
+      "company": "IBM",
+      "location": "Austin, Travis County",
+      "posted": "2026-12-09",
+      "disclosed": true,
+      "annual_pay": 230000.0,
+      "skills": []
+    },
+    {
+      "id": "5996272986",
+      "title": "Confluent - Staff Software Engineer - Infrastructure",
+      "company": "IBM",
+      "location": "Dallas, Texas",
+      "posted": "2026-12-09",
+      "disclosed": true,
+      "annual_pay": 230000.0,
+      "skills": []
+    },
+    {
+      "id": "5996272924",
+      "title": "Confluent Senior Software Engineer II, Secure Compute",
+      "company": "IBM",
+      "location": "Dallas, Texas",
+      "posted": "2026-12-09",
+      "disclosed": true,
+      "annual_pay": 188000.0,
+      "skills": []
+    },
+    {
+      "id": "5996272946",
+      "title": "Confluent Senior Software Engineer II, Secure Compute",
+      "company": "IBM",
+      "location": "Austin, Travis County",
+      "posted": "2026-12-09",
+      "disclosed": true,
+      "annual_pay": 188000.0,
+      "skills": []
+    },
+    {
+      "id": "5975947797",
+      "title": "Software Engineer",
+      "company": "Jobot",
+      "location": "Austin, Travis County",
+      "posted": "2026-11-23",
+      "disclosed": true,
+      "annual_pay": 135000.0,
+      "skills": [
+        "TypeScript",
+        "Full-Stack",
+        "Architecture"
+      ]
+    },
+    {
+      "id": "5989969751",
+      "title": "Software Engineer",
+      "company": "Actalent",
+      "location": "Richardson, Dallas",
+      "posted": "2026-12-04",
+      "disclosed": false,
+      "annual_pay": null,
+      "skills": [
+        "Linux",
+        "C"
+      ]
+    },
+    {
+      "id": "5998828794",
+      "title": "Software Engineer",
+      "company": "Judge Group, Inc.",
+      "location": "Fort Worth, Tarrant County",
+      "posted": "2026-12-10",
+      "disclosed": false,
+      "annual_pay": null,
+      "skills": []
+    },
+    {
+      "id": "5989970167",
+      "title": "Software Engineer",
+      "company": "Judge Group, Inc.",
+      "location": "Irving, Dallas",
+      "posted": "2026-12-04",
+      "disclosed": false,
+      "annual_pay": null,
+      "skills": [
+        "React",
+        "JavaScript",
+        "HTML5",
+        "CSS3",
+        "Redux",
+        "Flux",
+        "Git",
+        "Webpack"
+      ]
+    },
+    {
+      "id": "5996233668",
+      "title": "Staff Software Engineer",
+      "company": "dbt Labs",
+      "location": "Bee Cave, Travis County",
+      "posted": "2026-12-09",
+      "disclosed": false,
+      "annual_pay": null,
+      "skills": []
+    },
+    {
+      "id": "5996233695",
+      "title": "Staff Software Engineer",
+      "company": "dbt Labs",
+      "location": "Trammells, Harris County",
+      "posted": "2026-12-09",
+      "disclosed": false,
+      "annual_pay": null,
+      "skills": []
+    },
+    {
+      "id": "5996234394",
+      "title": "Staff Software Engineer",
+      "company": "dbt Labs",
+      "location": "Highland Park, Dallas",
+      "posted": "2026-12-09",
+      "disclosed": false,
+      "annual_pay": null,
+      "skills": []
+    },
+    {
+      "id": "5994771972",
+      "title": "Architect Software Engineer",
+      "company": "Housecall Pro",
+      "location": "Trammells, Harris County",
+      "posted": "2026-12-08",
+      "disclosed": false,
+      "annual_pay": null,
+      "skills": []
+    },
+    {
+      "id": "5994772344",
+      "title": "Architect Software Engineer",
+      "company": "Housecall Pro",
+      "location": "Bee Cave, Travis County",
+      "posted": "2026-12-08",
+      "disclosed": false,
+      "annual_pay": null,
+      "skills": []
+    },
+    {
+      "id": "5994772531",
+      "title": "Architect Software Engineer",
+      "company": "Housecall Pro",
+      "location": "Highland Park, Dallas",
+      "posted": "2026-12-08",
+      "disclosed": false,
+      "annual_pay": null,
+      "skills": []
+    },
+    {
+      "id": "5994422570",
+      "title": "Principal Software Engineer",
+      "company": "Jobot",
+      "location": "Austin, Travis County",
+      "posted": "2026-12-08",
+      "disclosed": true,
+      "annual_pay": 200000.0,
+      "skills": [
+        "Algorithms",
+        "Data Structure",
+        "C++",
+        "Rust",
+        "Linux"
+      ]
+    },
+    {
+      "id": "5996234281",
+      "title": "Java Software Engineer",
+      "company": "Charles Schwab",
+      "location": "Bee Cave, Travis County",
+      "posted": "2026-12-09",
+      "disclosed": false,
+      "annual_pay": null,
+      "skills": [
+        "Java"
+      ]
+    },
+    {
+      "id": "5998542776",
+      "title": "Software Engineer",
+      "company": "Apex Systems",
+      "location": "Fort Worth, Tarrant County",
+      "posted": "2026-12-10",
+      "disclosed": false,
+      "annual_pay": null,
+      "skills": [
+        "C++",
+        "Linux"
+      ]
+    },
+    {
+      "id": "5965013914",
+      "title": "Software Engineer (Starship)",
+      "company": "SpaceX",
+      "location": "Texas, US",
+      "posted": "2026-11-13",
+      "disclosed": false,
+      "annual_pay": null,
+      "skills": []
+    },
+    {
+      "id": "5996789173",
+      "title": "Flight Software Engineer",
+      "company": "Actalent",
+      "location": "Trammells, Harris County",
+      "posted": "2026-12-09",
+      "disclosed": false,
+      "annual_pay": null,
+      "skills": [
+        "C++",
+        "backend services",
+        "APIs",
+        "distributed systems",
+        "telemetry",
+        "command-and-control"
+      ]
+    },
+    {
+      "id": "5998727785",
+      "title": "Senior Software Engineer",
+      "company": "Eliassen Group",
+      "location": "Westlake, Denton County",
+      "posted": "2026-12-10",
+      "disclosed": false,
+      "annual_pay": null,
+      "skills": [
+        "cloud-based solutions",
+        "automation",
+        "web applications"
+      ]
+    },
+    {
+      "id": "5989969575",
+      "title": "Senior Software Engineer",
+      "company": "Judge Group, Inc.",
+      "location": "South Lake, Tarrant County",
+      "posted": "2026-12-04",
+      "disclosed": false,
+      "annual_pay": null,
+      "skills": [
+        "distributed software",
+        "software solutions"
+      ]
+    },
+    {
+      "id": "5991432659",
+      "title": "Specialist, Software Engineer",
+      "company": "Harris Corporation",
+      "location": "Greenville, Hunt County",
+      "posted": "2026-12-05",
+      "disclosed": false,
+      "annual_pay": null,
+      "skills": []
+    },
+    {
+      "id": "5954920193",
+      "title": "Software Engineer, Manufacturing",
+      "company": "SpaceX",
+      "location": "Bastrop, Bastrop County",
+      "posted": "2026-11-05",
+      "disclosed": false,
+      "annual_pay": null,
+      "skills": []
+    },
+    {
+      "id": "5952541740",
+      "title": "Senior Software Engineer",
+      "company": "Judge Group, Inc.",
+      "location": "South Lake, Tarrant County",
+      "posted": "2026-11-03",
+      "disclosed": false,
+      "annual_pay": null,
+      "skills": []
+    },
+    {
+      "id": "5972180668",
+      "title": "Software Engineer (Starship)",
+      "company": "SpaceX",
+      "location": "Bastrop, Bastrop County",
+      "posted": "2026-11-19",
+      "disclosed": false,
+      "annual_pay": null,
+      "skills": []
+    },
+    {
+      "id": "5960758520",
+      "title": "Embedded Software Engineer",
+      "company": "Texas Instruments Incorporated",
+      "location": "Highland Park, Dallas",
+      "posted": "2026-11-10",
+      "disclosed": false,
+      "annual_pay": null,
+      "skills": [
+        "embedded systems",
+        "embedded software",
+        "MSP microcontrollers"
+      ]
+    },
+    {
+      "id": "5992672821",
+      "title": "3D Software Engineer",
+      "company": "Peterson Technology Partners",
+      "location": "Plano, Collin County",
+      "posted": "2026-12-06",
+      "disclosed": false,
+      "annual_pay": null,
+      "skills": [
+        "geometry processing",
+        "interactive visualization",
+        "CAD/CAM"
+      ]
+    },
+    {
+      "id": "5989976910",
+      "title": "Flight Software Engineer",
+      "company": "Actalent",
+      "location": "Trammells, Harris County",
+      "posted": "2026-12-04",
+      "disclosed": false,
+      "annual_pay": null,
+      "skills": [
+        "C++",
+        "backend services",
+        "APIs",
+        "distributed systems",
+        "telemetry",
+        "command-and-control"
+      ]
+    },
+    {
+      "id": "6000488072",
+      "title": "Senior Software Engineer",
+      "company": "Judge Group, Inc.",
+      "location": "The Colony, Denton County",
+      "posted": "2026-12-11",
+      "disclosed": false,
+      "annual_pay": null,
+      "skills": [
+        "Java",
+        "Spring Boot",
+        "Microservices",
+        "AWS Cloud"
+      ]
+    },
+    {
+      "id": "5988225894",
+      "title": "Senior Software Engineer, Orchestration",
+      "company": "dbt Labs",
+      "location": "Bee Cave, Travis County",
+      "posted": "2026-12-03",
+      "disclosed": false,
+      "annual_pay": null,
+      "skills": []
+    },
+    {
+      "id": "5994772122",
+      "title": "Senior Staff Software Engineer",
+      "company": "Housecall Pro",
+      "location": "Highland Park, Dallas",
+      "posted": "2026-12-08",
+      "disclosed": false,
+      "annual_pay": null,
+      "skills": []
+    },
+    {
+      "id": "5994772126",
+      "title": "Senior Staff Software Engineer",
+      "company": "Housecall Pro",
+      "location": "Bee Cave, Travis County",
+      "posted": "2026-12-08",
+      "disclosed": false,
+      "annual_pay": null,
+      "skills": []
+    },
+    {
+      "id": "5994772110",
+      "title": "Senior Staff Software Engineer",
+      "company": "Housecall Pro",
+      "location": "Trammells, Harris County",
+      "posted": "2026-12-08",
+      "disclosed": false,
+      "annual_pay": null,
+      "skills": []
+    },
+    {
+      "id": "6002259707",
+      "title": "Full-Stack Software Engineer",
+      "company": "Jobot",
+      "location": "Bedford, Tarrant County",
+      "posted": "2026-12-13",
+      "disclosed": true,
+      "annual_pay": 147500.0,
+      "skills": [
+        ".Net"
+      ]
+    }
+  ]
+}
