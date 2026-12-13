@@ -1,0 +1,697 @@
+{
+  "summary": "Of the ads we screened for Data Analyst in Bangalore, 39 matched. The median annual midpoint was INR 1,450,000.00.",
+  "coverage": {
+    "adzuna_total_initial_query": 88,
+    "retrieved": 50,
+    "unique_relevant": 39,
+    "comparable_salaries": 3
+  },
+  "insights": [
+    {
+      "finding": "Unique matching ads",
+      "confidence": "High",
+      "count": 39,
+      "posting_ids": [
+        "5955041425",
+        "5969568911",
+        "5983734064",
+        "5956638570",
+        "5987233012",
+        "5931827287",
+        "5988869393",
+        "5996767200",
+        "5935580888",
+        "5964774530",
+        "5972408749",
+        "5972370915",
+        "5987239980",
+        "5979238099",
+        "5989783492",
+        "5982300432",
+        "5995666089",
+        "6001461608",
+        "6000805227",
+        "6000804540",
+        "6002220974",
+        "6002218969",
+        "5945911691",
+        "5973111570",
+        "5932384734",
+        "5970531286",
+        "5986177203",
+        "5987462482",
+        "5991319463",
+        "5990723811",
+        "5994548741",
+        "5983333533",
+        "5996252513",
+        "5997996462",
+        "6000814523",
+        "5953983084",
+        "5988869388",
+        "5957706366",
+        "5930114568"
+      ]
+    },
+    {
+      "finding": "Posted in the last 30 days",
+      "confidence": "High",
+      "count": 29,
+      "posting_ids": [
+        "5969568911",
+        "5983734064",
+        "5987233012",
+        "5988869393",
+        "5996767200",
+        "5972408749",
+        "5972370915",
+        "5987239980",
+        "5979238099",
+        "5989783492",
+        "5982300432",
+        "5995666089",
+        "6001461608",
+        "6000805227",
+        "6000804540",
+        "6002220974",
+        "6002218969",
+        "5973111570",
+        "5970531286",
+        "5986177203",
+        "5987462482",
+        "5991319463",
+        "5990723811",
+        "5994548741",
+        "5983333533",
+        "5996252513",
+        "5997996462",
+        "6000814523",
+        "5988869388"
+      ]
+    },
+    {
+      "finding": "Disclosed pay",
+      "confidence": "Low",
+      "count": 3,
+      "posting_ids": [
+        "5955041425",
+        "5987233012",
+        "5997996462"
+      ]
+    },
+    {
+      "finding": "Median annual midpoint — INR 1,450,000.00",
+      "confidence": "Low",
+      "count": 3,
+      "posting_ids": [
+        "5955041425",
+        "5987233012",
+        "5997996462"
+      ]
+    },
+    {
+      "finding": "Hiring employer — Eurofins GSC IT DC",
+      "confidence": "Low",
+      "count": 3,
+      "posting_ids": [
+        "5969568911",
+        "5988869393",
+        "5988869388"
+      ]
+    },
+    {
+      "finding": "Hiring employer — Smiths Detection",
+      "confidence": "Low",
+      "count": 2,
+      "posting_ids": [
+        "5983734064",
+        "5996767200"
+      ]
+    },
+    {
+      "finding": "Hiring employer — Cisco",
+      "confidence": "Low",
+      "count": 2,
+      "posting_ids": [
+        "6001461608",
+        "6002218969"
+      ]
+    },
+    {
+      "finding": "Skill — SQL",
+      "confidence": "Medium",
+      "count": 5,
+      "posting_ids": [
+        "5955041425",
+        "5983734064",
+        "5996767200",
+        "6000805227",
+        "5957706366"
+      ]
+    },
+    {
+      "finding": "Skill — Business Intelligence",
+      "confidence": "Medium",
+      "count": 5,
+      "posting_ids": [
+        "5988869393",
+        "6002220974",
+        "6002218969",
+        "5953983084",
+        "5988869388"
+      ]
+    },
+    {
+      "finding": "Skill — data engineering",
+      "confidence": "Low",
+      "count": 2,
+      "posting_ids": [
+        "5955041425",
+        "5996767200"
+      ]
+    },
+    {
+      "finding": "Skill — automation",
+      "confidence": "Low",
+      "count": 2,
+      "posting_ids": [
+        "5955041425",
+        "5935580888"
+      ]
+    },
+    {
+      "finding": "Skill — data pipelines",
+      "confidence": "Low",
+      "count": 2,
+      "posting_ids": [
+        "5955041425",
+        "5997996462"
+      ]
+    }
+  ],
+  "pay": {
+    "currency": "INR",
+    "disclosed": 3,
+    "disclosure_percent": 7.7,
+    "comparable": 3,
+    "median": 1450000.0,
+    "p25": 1175000.0,
+    "p75": 1525000.0
+  },
+  "recommendations": {
+    "title": "Data Analyst",
+    "annual_band": null,
+    "skills": [
+      "SQL",
+      "Business Intelligence",
+      "data engineering",
+      "automation",
+      "data pipelines"
+    ]
+  },
+  "outlook": "Hard to fill",
+  "reason": "29 ads from 24 known employers in the last 30 days.",
+  "run_notes": [
+    "Adzuna as of 2026-12-13 UTC. Request — Data Analyst, Bangalore",
+    "Required — None",
+    "Preferred — None",
+    "Ads analysed — 48. Excluded 8 unrelated and 1 uncertain. Unprocessed 0.",
+    "Demand only. Candidate supply is unknown. Missing currency defaults to the local currency.",
+    "Annual pay assumes 2,080 hours or 12 months. Untagged pay assumes a year, excluding midpoints below INR 100,000 or USD 10,000.",
+    "Data Analyst · days — 60 · rows — 50.",
+    "Search coverage may be partial. Totals across queries can overlap."
+  ],
+  "evidence": [
+    {
+      "id": "5955041425",
+      "title": "Data Analyst",
+      "company": "Rentomojo",
+      "location": "Bangalore, Karnataka",
+      "posted": "2026-11-06",
+      "disclosed": true,
+      "annual_pay": 900000.0,
+      "skills": [
+        "SQL",
+        "data engineering",
+        "automation",
+        "business storytelling",
+        "data pipelines",
+        "reporting workflows",
+        "growth marketing"
+      ]
+    },
+    {
+      "id": "5969568911",
+      "title": "Data Analyst",
+      "company": "Eurofins GSC IT DC",
+      "location": "Bangalore, Karnataka",
+      "posted": "2026-11-18",
+      "disclosed": false,
+      "annual_pay": null,
+      "skills": []
+    },
+    {
+      "id": "5983734064",
+      "title": "Data Analyst",
+      "company": "Smiths Detection",
+      "location": "Bangalore, Karnataka",
+      "posted": "2026-12-01",
+      "disclosed": false,
+      "annual_pay": null,
+      "skills": [
+        "Power BI",
+        "DAX",
+        "Power Query",
+        "SQL"
+      ]
+    },
+    {
+      "id": "5956638570",
+      "title": "Senior Data Analyst",
+      "company": "Aqilea",
+      "location": "Bangalore, Karnataka",
+      "posted": "2026-11-07",
+      "disclosed": false,
+      "annual_pay": null,
+      "skills": []
+    },
+    {
+      "id": "5987233012",
+      "title": "Sr. Data Analyst",
+      "company": "Time Hack Consulting",
+      "location": "Bangalore, Karnataka",
+      "posted": "2026-12-03",
+      "disclosed": true,
+      "annual_pay": 1600000.0,
+      "skills": [
+        "Ind AS 109",
+        "PD",
+        "LGD",
+        "EAD"
+      ]
+    },
+    {
+      "id": "5931827287",
+      "title": "Marketing Data Analyst",
+      "company": "Cross Border Talents",
+      "location": "Bangalore, Karnataka",
+      "posted": "2026-10-17",
+      "disclosed": false,
+      "annual_pay": null,
+      "skills": [
+        "Tableau",
+        "marketing analytics"
+      ]
+    },
+    {
+      "id": "5988869393",
+      "title": "Senior Data Analyst",
+      "company": "Eurofins GSC IT DC",
+      "location": "Bangalore, Karnataka",
+      "posted": "2026-12-04",
+      "disclosed": false,
+      "annual_pay": null,
+      "skills": [
+        "Data Analytics",
+        "Business Intelligence",
+        "Artificial Intelligence",
+        "Application Development",
+        "Intelligent Automation"
+      ]
+    },
+    {
+      "id": "5996767200",
+      "title": "Senior Data Analyst",
+      "company": "Smiths Detection",
+      "location": "Bangalore, Karnataka",
+      "posted": "2026-12-10",
+      "disclosed": false,
+      "annual_pay": null,
+      "skills": [
+        "SQL",
+        "Power BI",
+        "data modelling",
+        "data engineering"
+      ]
+    },
+    {
+      "id": "5935580888",
+      "title": "Data Analyst",
+      "company": "GE Vernova",
+      "location": "Bangalore, Karnataka",
+      "posted": "2026-10-20",
+      "disclosed": false,
+      "annual_pay": null,
+      "skills": [
+        "ELT",
+        "ETL",
+        "automation"
+      ]
+    },
+    {
+      "id": "5964774530",
+      "title": "Data Analyst",
+      "company": "Fam",
+      "location": "Bangalore, Karnataka",
+      "posted": "2026-11-13",
+      "disclosed": false,
+      "annual_pay": null,
+      "skills": []
+    },
+    {
+      "id": "5972408749",
+      "title": "Data Analyst",
+      "company": "Aditi Tech Consulting Private Limited",
+      "location": "Bangalore, Karnataka",
+      "posted": "2026-11-20",
+      "disclosed": false,
+      "annual_pay": null,
+      "skills": [
+        "SAP",
+        "Databricks",
+        "Data Quality"
+      ]
+    },
+    {
+      "id": "5972370915",
+      "title": "Data Analyst",
+      "company": "Gururo",
+      "location": "Bangalore, Karnataka",
+      "posted": "2026-11-20",
+      "disclosed": false,
+      "annual_pay": null,
+      "skills": [
+        "master data",
+        "relational databases"
+      ]
+    },
+    {
+      "id": "5987239980",
+      "title": "Data Analyst",
+      "company": "ascendion",
+      "location": "Bangalore, Karnataka",
+      "posted": "2026-12-03",
+      "disclosed": false,
+      "annual_pay": null,
+      "skills": []
+    },
+    {
+      "id": "5979238099",
+      "title": "Data Analyst",
+      "company": "Zimmer Biomet",
+      "location": "Bangalore, Karnataka",
+      "posted": "2026-11-26",
+      "disclosed": false,
+      "annual_pay": null,
+      "skills": []
+    },
+    {
+      "id": "5989783492",
+      "title": "Data Analyst",
+      "company": "India’s first online school",
+      "location": "Bangalore, Karnataka",
+      "posted": "2026-12-04",
+      "disclosed": false,
+      "annual_pay": null,
+      "skills": []
+    },
+    {
+      "id": "5982300432",
+      "title": "Data Analyst",
+      "company": "IBM",
+      "location": "Bangalore, Karnataka",
+      "posted": "2026-11-29",
+      "disclosed": false,
+      "annual_pay": null,
+      "skills": []
+    },
+    {
+      "id": "5995666089",
+      "title": "Data Analyst",
+      "company": "Danaher Corporation",
+      "location": "Bangalore, Karnataka",
+      "posted": "2026-12-09",
+      "disclosed": false,
+      "annual_pay": null,
+      "skills": []
+    },
+    {
+      "id": "6001461608",
+      "title": "Data Analyst",
+      "company": "Cisco",
+      "location": "Bangalore, Karnataka",
+      "posted": "2026-12-12",
+      "disclosed": false,
+      "annual_pay": null,
+      "skills": []
+    },
+    {
+      "id": "6000805227",
+      "title": "Data Analyst",
+      "company": "Kyndryl",
+      "location": "Bangalore, Karnataka",
+      "posted": "2026-12-12",
+      "disclosed": false,
+      "annual_pay": null,
+      "skills": [
+        "Risk Analytics",
+        "Credit Risk",
+        "SQL",
+        "PL/SQL",
+        "Python",
+        "SAS",
+        "PySpark",
+        "cloud-based data platforms"
+      ]
+    },
+    {
+      "id": "6000804540",
+      "title": "Data Analyst",
+      "company": "Insight Global",
+      "location": "Bangalore, Karnataka",
+      "posted": "2026-12-12",
+      "disclosed": false,
+      "annual_pay": null,
+      "skills": []
+    },
+    {
+      "id": "6002220974",
+      "title": "Data Analyst",
+      "company": "Target",
+      "location": "Bangalore, Karnataka",
+      "posted": "2026-12-13",
+      "disclosed": false,
+      "annual_pay": null,
+      "skills": [
+        "business intelligence",
+        "advanced analytics"
+      ]
+    },
+    {
+      "id": "6002218969",
+      "title": "Data Analyst",
+      "company": "Cisco",
+      "location": "Bangalore, Karnataka",
+      "posted": "2026-12-13",
+      "disclosed": false,
+      "annual_pay": null,
+      "skills": [
+        "business intelligence"
+      ]
+    },
+    {
+      "id": "5945911691",
+      "title": "Principal Data Analyst",
+      "company": "Ethos Life",
+      "location": "Bangalore, Karnataka",
+      "posted": "2026-10-29",
+      "disclosed": false,
+      "annual_pay": null,
+      "skills": []
+    },
+    {
+      "id": "5973111570",
+      "title": "AI Data Analyst",
+      "company": "Rockwell Automation",
+      "location": "Bangalore, Karnataka",
+      "posted": "2026-11-20",
+      "disclosed": false,
+      "annual_pay": null,
+      "skills": []
+    },
+    {
+      "id": "5932384734",
+      "title": "Senior Data Analyst",
+      "company": "MiQ",
+      "location": "Bangalore, Karnataka",
+      "posted": "2026-10-17",
+      "disclosed": false,
+      "annual_pay": null,
+      "skills": []
+    },
+    {
+      "id": "5970531286",
+      "title": "Senior Data Analyst",
+      "company": "Noora Health",
+      "location": "Indiranagar, Bangalore",
+      "posted": "2026-11-18",
+      "disclosed": false,
+      "annual_pay": null,
+      "skills": []
+    },
+    {
+      "id": "5986177203",
+      "title": "(Senior) Data Analyst",
+      "company": "Euromonitor",
+      "location": "Bangalore, Karnataka",
+      "posted": "2026-12-02",
+      "disclosed": false,
+      "annual_pay": null,
+      "skills": [
+        "programmer"
+      ]
+    },
+    {
+      "id": "5987462482",
+      "title": "Senior Data Analyst",
+      "company": "Target",
+      "location": "Bangalore, Karnataka",
+      "posted": "2026-12-03",
+      "disclosed": false,
+      "annual_pay": null,
+      "skills": []
+    },
+    {
+      "id": "5991319463",
+      "title": "Data Analyst- Finance",
+      "company": "Paytm",
+      "location": "Bangalore, Karnataka",
+      "posted": "2026-12-05",
+      "disclosed": false,
+      "annual_pay": null,
+      "skills": []
+    },
+    {
+      "id": "5990723811",
+      "title": "Senior Data Analyst",
+      "company": "Epsilon",
+      "location": "Ramakrishna Hegde Nagar, Bangalore",
+      "posted": "2026-12-05",
+      "disclosed": false,
+      "annual_pay": null,
+      "skills": []
+    },
+    {
+      "id": "5994548741",
+      "title": "Senior Data Analyst",
+      "company": "7-Eleven Global Solution Center – India",
+      "location": "Bangalore, Karnataka",
+      "posted": "2026-12-08",
+      "disclosed": false,
+      "annual_pay": null,
+      "skills": []
+    },
+    {
+      "id": "5983333533",
+      "title": "DATA ANALYST L3",
+      "company": "Wipro",
+      "location": "Bangalore, Karnataka",
+      "posted": "2026-11-30",
+      "disclosed": false,
+      "annual_pay": null,
+      "skills": [
+        "reports",
+        "dashboards",
+        "interactive visualizations",
+        "data warehouses",
+        "database",
+        "data integration",
+        "modelling"
+      ]
+    },
+    {
+      "id": "5996252513",
+      "title": "Data Analyst II",
+      "company": "MiQ",
+      "location": "Bangalore, Karnataka",
+      "posted": "2026-12-09",
+      "disclosed": false,
+      "annual_pay": null,
+      "skills": []
+    },
+    {
+      "id": "5997996462",
+      "title": "Senior Data Analyst",
+      "company": "Scripbox",
+      "location": "Richmond Town, Bangalore",
+      "posted": "2026-12-10",
+      "disclosed": true,
+      "annual_pay": 1450000.0,
+      "skills": [
+        "data pipelines",
+        "dashboards"
+      ]
+    },
+    {
+      "id": "6000814523",
+      "title": "Sr. Data Analyst",
+      "company": "Stanley Black and Decker",
+      "location": "Koramangala, Bangalore",
+      "posted": "2026-12-12",
+      "disclosed": false,
+      "annual_pay": null,
+      "skills": []
+    },
+    {
+      "id": "5953983084",
+      "title": "Data Analyst / Business Intelligence Developer",
+      "company": "PrimeTalentBridge",
+      "location": "Bangalore, Karnataka",
+      "posted": "2026-11-05",
+      "disclosed": false,
+      "annual_pay": null,
+      "skills": [
+        "business intelligence",
+        "reporting",
+        "dashboard development"
+      ]
+    },
+    {
+      "id": "5988869388",
+      "title": "BI/Data Analyst - Power Platform",
+      "company": "Eurofins GSC IT DC",
+      "location": "Bangalore, Karnataka",
+      "posted": "2026-12-04",
+      "disclosed": false,
+      "annual_pay": null,
+      "skills": [
+        "Business Intelligence",
+        "AI",
+        "Application Development",
+        "Intelligent Automation"
+      ]
+    },
+    {
+      "id": "5957706366",
+      "title": "Techno-Functional Data Analyst",
+      "company": "Luxoft India Llp",
+      "location": "Bangalore, Karnataka",
+      "posted": "2026-11-08",
+      "disclosed": false,
+      "annual_pay": null,
+      "skills": [
+        "SQL"
+      ]
+    },
+    {
+      "id": "5930114568",
+      "title": "Senior Data Analyst II",
+      "company": "RELX INC",
+      "location": "Bangalore, Karnataka",
+      "posted": "2026-10-16",
+      "disclosed": false,
+      "annual_pay": null,
+      "skills": []
+    }
+  ]
+}
