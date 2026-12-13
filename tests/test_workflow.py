@@ -76,3 +76,27 @@ def test_explicit_window_and_variant_filter(offline):
     assert result["brief"].recommendations.annual_band is None
 
 
+def test_201_ads(offline):
+    offline.rows = rows(201)
+    brief = offline.run()["brief"]
+    assert sorted(map(len, offline.batches)) == [1] + [20] * 10
+    assert brief.coverage.unique_relevant == 201
+    assert (brief.pay.p25, brief.pay.median, brief.pay.p75) == (100050, 100100, 100150)
+    assert brief.recommendations.annual_band == (100050, 100150)
+
+
+def test_first_search_failure(offline, monkeypatch):
+    monkeypatch.setattr(httpx, "get", lambda *a, **kw: httpx.Response(401))
+    with pytest.raises(RuntimeError, match="Adzuna HTTP 401"):
+        offline.run()
+
+
+def test_later_failure(offline, monkeypatch):
+    offline.rows = rows(3)
+
+    def get(*a, **kwargs):
+        return httpx.Response(403) if offline.calls else offline.get(*a, **kwargs)
+
+    monkeypatch.setattr(httpx, "get", get)
+    result = offline.run()
+    assert len(result["matches"]) == 3 and "403" in result["brief"].run_notes[-1]
