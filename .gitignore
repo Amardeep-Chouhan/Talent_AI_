@@ -1,0 +1,25 @@
+# Local credentials and environments
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+.venv/
+venv/
+
+# Python and editor state
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+.vscode/
+.idea/
+*.log
+
+# Private inputs and local downloads
+*.pdf
+*.zip
+/brief*.json
+/brief*.md
+/raw/
+/results/
