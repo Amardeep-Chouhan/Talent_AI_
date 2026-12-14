@@ -16,7 +16,6 @@ A snippet may omit a required skill or work arrangement. Treating that ad as unc
 
 A first-query outage raises an error. Later outages preserve prior results. A failed classification batch appears as unprocessed in the notes. An annual-pay assumption can still misread a monthly figure. Five comparable ads are enough to suggest a band, but the confidence tag shows when coverage is thin. Hiring difficulty reflects advertised demand alone. Candidate availability remains unknown.
 
-I have run it live on a small number of requests, including “Data Analyst, Bangalore” and “Engineer, Texas”. The pipeline completed and every insight traced back to real postings, but three weaknesses showed. First, deduplication matches title, employer, location and date, so one job posted in several cities counts as several ads. In the Texas run, four IBM ads were really two jobs, which inflated the employer ranking and pulled the pay median upward. Second, a broad title such as Software Engineer mixes seniority levels, which widens the pay range. Third, the outlook reads Hard to fill once a 50-ad sample contains 25 ads from 10 employers, which is easy to reach. I set those thresholds myself, and they need calibration against real hiring outcomes.
 
 ## Next step
 
