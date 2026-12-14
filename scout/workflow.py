@@ -18,7 +18,8 @@ BATCH_SIZE, MAX_PARALLEL = 20, 3
 def questions(state):
     spec = state["criteria"]
     prompts = []
-    if spec.role.casefold() in ("", "engineer", "developer"):
+    if spec.role.casefold() in (    "", "engineer", "developer", "manager",
+    "analyst", "consultant", "specialist", "designer"):
         prompts.append("Which role or discipline should I research?")
     if not spec.location or spec.scope == "missing":
         prompts.append("Which city or region and country should I search?")
